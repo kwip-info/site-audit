@@ -6,7 +6,7 @@
 
 Site Audit checks the files in a static website build before deployment. It follows local links and fragments, reads social preview images, and compares canonical URLs with a sitemap. It runs offline, which lets you test an unpublished website against its intended public domain.
 
-[Project notes](https://kwip.info/work/site-audit/) · [Where this started](https://kwip.info/work/kwip-journal/) · [Trevor Ewert on LinkedIn](https://www.linkedin.com/in/trevor-ewert/) · [MIT](LICENSE)
+[Checking static sites for broken links and missing previews](https://kwip.info/work/site-audit/) · [Where this started](https://kwip.info/work/kwip-journal/) · [Trevor Ewert on LinkedIn](https://www.linkedin.com/in/trevor-ewert/) · [MIT](LICENSE)
 
 ## Try the bundled site
 
